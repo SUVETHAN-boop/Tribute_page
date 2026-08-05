@@ -1,0 +1,136 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f4f4;
+    color:#333;
+    line-height:1.8;
+}
+
+
+.header{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-family:'Merriweather',serif;
+    font-size:3rem;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+/* Image */
+
+.image-section{
+    background:white;
+    padding:40px;
+    text-align:center;
+}
+
+.image-section img{
+    width:320px;
+    max-width:100%;
+    border-radius:12px;
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+/* Biography */
+
+.bio{
+    background:#e8f1ff;
+    padding:60px 12%;
+}
+
+.bio h2{
+    text-align:center;
+    font-family:'Merriweather',serif;
+    margin-bottom:30px;
+}
+
+.bio p{
+    margin-bottom:20px;
+    text-align:justify;
+}
+
+/* Timeline */
+
+.timeline{
+    background:white;
+    padding:60px 12%;
+}
+
+.timeline h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-family:'Merriweather',serif;
+}
+
+.timeline ol{
+    max-width:700px;
+    margin:auto;
+}
+
+.timeline li{
+    background:#dbeafe;
+    margin:15px 0;
+    padding:15px;
+    border-left:6px solid #2563eb;
+    border-radius:6px;
+}
+
+/* Quote */
+
+.quote{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.quote blockquote{
+    font-size:1.6rem;
+    font-style:italic;
+    font-family:'Merriweather',serif;
+}
+
+.quote p{
+    margin-top:20px;
+}
+
+/* Footer */
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+header h1{
+    font-size:2.2rem;
+}
+
+.bio,
+.timeline{
+    padding:40px 25px;
+}
+
+.quote blockquote{
+    font-size:1.2rem;
+}
+
+}
